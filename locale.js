@@ -19,7 +19,7 @@ window.ExodusLocale=(()=>{
   [/^Receive an asset$/,['Receive an asset','Recibir un activo','Recevoir un actif','Asset empfangen','Получить актив','Varlık alın']],
   [/^Market data · (.+)$/,['Market data · $1','Datos de mercado · $1','Données du marché · $1','Marktdaten · $1','Рыночные данные · $1','Piyasa verileri · $1']],
   [/^Updated (.+)$/,['Updated $1','Actualizado $1','Mis à jour $1','Aktualisiert $1','Обновлено $1','Güncellendi: $1']],
-  [/^CoinGecko · Updated (.+)$/,['CoinGecko · Updated $1','CoinGecko · Actualizado $1','CoinGecko · Mis à jour $1','CoinGecko · Aktualisiert $1','CoinGecko · Обновлено $1','CoinGecko · Güncellendi: $1']],
+  [/^(CoinGecko|Binance) · Updated (.+)$/,['$1 · Updated $2','$1 · Actualizado $2','$1 · Mis à jour $2','$1 · Aktualisiert $2','$1 · Обновлено $2','$1 · Güncellendi: $2']],
   [/^Display currency: (.+)$/,['Display currency: $1','Moneda de visualización: $1','Devise d’affichage : $1','Anzeigewährung: $1','Валюта отображения: $1','Görüntüleme para birimi: $1']],
   [/^Amount in (.+)$/,['Amount in $1','Importe en $1','Montant en $1','Betrag in $1','Сумма в $1','$1 cinsinden tutar']],
   [/^Enter or paste (.+) address$/,['Enter or paste $1 address','Introduce o pega la dirección de $1','Saisissez ou collez l’adresse $1','$1-Adresse eingeben oder einfügen','Введите или вставьте адрес $1','$1 adresini girin veya yapıştırın']]
