@@ -1,0 +1,56 @@
+/* Touch controls respond immediately without double-tap zoom. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.app-mode body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+button,a,[role="button"],input,select,textarea{touch-action:manipulation}
+button,a,[role="button"]{-webkit-tap-highlight-color:transparent}
+img,svg{-webkit-user-drag:none}
+@media(pointer:coarse),(max-width:720px){
+ .account-card input:not([type="checkbox"]),.account-card textarea,.search-box input,.field input,.note-input,select{font-size:16px}
+ .profile,.icon-button,.asset-dismiss,.sheet-close,.install-dialog-close{min-width:44px;min-height:44px}
+ .pill,.account-link,.install-app-button{min-height:44px}
+ .asset-row:hover{transform:none}
+ button:active:not(:disabled),a:active{filter:brightness(1.13)}
+ .asset-row:active{background:#ffffff0c}
+}
+
+/* Installed app chrome stays at a stable scale; system accessibility zoom remains available. */
+html.app-mode{touch-action:pan-x pan-y;overscroll-behavior:none}
+.app-mode button,.app-mode a,.app-mode .header-label,.app-mode .action-grid,.app-mode .plain-setting{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.app-mode input,.app-mode textarea,.app-mode .settings-account dd,.app-mode .address-chip{-webkit-user-select:text;user-select:text}
+.app-mode .install-card{display:none}
+
+@media(max-width:720px),(pointer:coarse){
+ html.app-mode{height:100%;overflow:hidden}
+ .app-mode body{position:fixed;inset:0;width:100%;height:var(--app-height,100dvh);margin:0;padding:0!important;overflow:hidden!important;overscroll-behavior:none}
+ .app-mode .app{display:block;max-width:none;height:100%;min-height:0;overflow:hidden}
+ .app-mode .sidebar,.app-mode .right-rail{display:none}
+ .app-mode .app>main{display:block;height:100%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 max(19px,env(safe-area-inset-right)) calc(112px + env(safe-area-inset-bottom)) max(19px,env(safe-area-inset-left));scroll-padding:24px 0 110px}
+ .app-mode .app>main::-webkit-scrollbar{display:none}
+ .app-mode main>header{position:relative;top:auto;z-index:auto;margin:0 -19px 18px;padding:calc(12px + env(safe-area-inset-top)) 19px 12px;background:transparent;backdrop-filter:none;border:0;box-shadow:none}
+ .app-mode #view{min-height:0;overflow:visible;padding:0}
+ .app-mode #view::-webkit-scrollbar{display:none}
+ .app-mode .dock{position:fixed;left:50%;right:auto;bottom:calc(6px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(280px,calc(100% - 40px));gap:4px;margin:0;border:1px solid #ffffff18;border-radius:34px;background:#27243bed;padding:6px 8px;box-shadow:0 8px 28px #100d252e;backdrop-filter:blur(18px)}
+ .app-mode .dock button{flex:1;width:auto;height:50px;border-radius:26px;gap:4px;color:#c6c0da}
+ .app-mode .dock button.active{color:#f3edff;background:#9d83ed2b}
+ .app-mode .dock button>span:last-child{font-size:11px;font-weight:500}
+ .app-mode.keyboard-open .dock{visibility:hidden;pointer-events:none}
+ .app-mode .account-gate{height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:max(24px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));scroll-padding:24px}
+ .app-mode.keyboard-open .account-gate{place-items:start center}
+ .app-mode .asset-layer{height:calc(var(--app-height,100dvh) - env(safe-area-inset-top) - 8px);bottom:var(--keyboard-offset,0px);overscroll-behavior:contain;padding-bottom:max(28px,env(safe-area-inset-bottom));scroll-padding-top:24px;scroll-padding-bottom:32px}
+ .app-mode .asset-layer[data-mode="asset"]{padding-bottom:0}
+ .app-mode .asset-layer[data-mode="asset"] .detail-top{padding-top:20px}
+ .app-mode .asset-layer[data-mode="asset"] .asset-name{font-size:18px;margin-bottom:14px}
+ .app-mode .asset-layer[data-mode="asset"] .detail-top .money{font-size:52px}
+ .app-mode .asset-layer[data-mode="asset"] .live-badge{margin:12px 0;padding:6px 12px}
+ .app-mode .asset-layer[data-mode="asset"] .detail-market-chart{margin-top:18px}
+ .app-mode .asset-layer[data-mode="asset"] .detail-price-svg{height:180px}
+ .app-mode .asset-layer .action-grid{padding-bottom:max(24px,env(safe-area-inset-bottom))}
+ .app-mode .sheet{bottom:var(--keyboard-offset,0px);max-height:calc(var(--app-height,100dvh) - env(safe-area-inset-top) - 8px);padding-bottom:max(30px,env(safe-area-inset-bottom));scroll-padding-bottom:32px;overscroll-behavior:contain}
+ .app-mode .amount-sheet{height:calc(var(--app-height,100dvh) - env(safe-area-inset-top) - 8px)}
+ .app-mode .install-dialog{max-height:calc(var(--app-height,100dvh) - 32px)}
+ .app-mode .scrim,.app-mode .asset-backdrop{overscroll-behavior:none}
+}
+@media(prefers-reduced-motion:reduce){button,a{transition:none!important}}
+
+.dock .dock-icon{display:block;width:32px;height:32px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 1px 1px #0002)}
+@media(max-width:720px){html:not(.app-mode) .dock{bottom:calc(6px + env(safe-area-inset-bottom))}}

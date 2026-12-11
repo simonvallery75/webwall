@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+ <defs>
+  <linearGradient id="card" x1="22" y1="5" x2="22" y2="18" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".4" stop-color="#e1e1e2"/><stop offset="1" stop-color="#96969f"/></linearGradient>
+  <linearGradient id="purple" x1="10" y1="13" x2="39" y2="46" gradientUnits="userSpaceOnUse"><stop stop-color="#9968ff"/><stop offset=".48" stop-color="#8051f4"/><stop offset="1" stop-color="#5e3ade"/></linearGradient>
+  <linearGradient id="edge" x1="8" y1="15" x2="8" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#c3a0ff"/><stop offset="1" stop-color="#8b6aff"/></linearGradient>
+ </defs>
+ <rect x="8" y="6" width="29" height="17" rx="2.8" fill="url(#card)"/>
+ <path d="M10 7.2h25" stroke="#fff" stroke-opacity=".7" stroke-width="1.2"/>
+ <path d="M7 14h31a5 5 0 0 1 5 5v20a6 6 0 0 1-6 6H13a6 6 0 0 1-6-6V14Z" fill="url(#purple)" stroke="#a382ff" stroke-width="1.1"/>
+ <path d="M8 15.2h30.1a3.6 3.6 0 0 1 3.7 3.5" stroke="#c5aaff" stroke-opacity=".6" stroke-width="1.2"/>
+ <path d="M8 17v21.3a5.3 5.3 0 0 0 5.3 5.4h23.5" stroke="url(#edge)" stroke-width="1.1"/>
+ <circle cx="34.3" cy="29.4" r="3.5" fill="#fff"/>
+ <circle cx="34.3" cy="29.1" r="2.4" fill="#fff" fill-opacity=".8"/>
+</svg>
